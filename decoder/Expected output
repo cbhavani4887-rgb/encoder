@@ -1,0 +1,9 @@
+Enable = 0 → 0000
+
+Enable = 1:
+SEL 00 → 0001
+SEL 01 → 0010
+SEL 10 → 0100
+SEL 11 → 1000
+
+Enable = 0 → 0000
